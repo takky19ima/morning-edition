@@ -1,0 +1,43 @@
+name: Note to KK
+
+# A short personal message to KK through the paper's bot.
+# The text never goes into this public repo or the logs: it travels as the NOTE secret.
+#   gh secret set NOTE --body "…"   →   gh workflow run note.yml   →   gh secret delete NOTE
+# It goes to the readers of KK's paper (TELEGRAM_CHAT_ID) who aren't the owner (TELEGRAM_CHAT_ID_MY),
+# and only if that is exactly one chat, so it can't reach anyone else by mistake.
+on:
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send the note
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          READERS: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OWNER: ${{ secrets.TELEGRAM_CHAT_ID_MY }}
+          NOTE: ${{ secrets.NOTE }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.request
+
+          ids = lambda name: {c.strip() for c in os.environ.get(name, "").split(",") if c.strip()}
+          to = ids("READERS") - ids("OWNER")
+          note = os.environ.get("NOTE", "").strip()
+          if not note:
+              sys.exit("The NOTE secret is empty or missing; nothing sent.")
+          if len(to) != 1:
+              sys.exit(f"Expected exactly one reader besides the owner, found {len(to)}; nothing sent.")
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage",
+              data=json.dumps({"chat_id": to.pop(), "text": note}).encode(),
+              headers={"Content-Type": "application/json"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  ok = json.load(r).get("ok")
+          except urllib.error.HTTPError as err:
+              sys.exit(f"Telegram said no ({err.code}): {json.load(err).get('description')}")
+          print("Sent." if ok else "Telegram did not confirm.")
+          PY

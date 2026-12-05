@@ -44,6 +44,9 @@ Readers who get the paper every morning are listed in the `TELEGRAM_CHAT_ID` sec
 A new reader's chat id shows up in the Vercel logs (`chat 123456789 (Name) sent /start`) after they press Start.
 If the bot's address ever changes: Actions → **Connect bot** → Run workflow with the new URL.
 
+A personal note to KK through the bot: `gh secret set NOTE --body "…"`, then `gh workflow run note.yml`,
+then `gh secret delete NOTE`. The text stays out of the repo and the logs (`.github/workflows/note.yml`).
+
 ### Her journal
 
 At the end of KK's web page there is a page for her dreams and thoughts. Only a browser her morning
