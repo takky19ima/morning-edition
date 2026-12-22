@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Утро — № 43, 22 декабря</title>
+<meta name="description" content="Конгресс США принял ограничения на экспорт чипов ИИ после скандала с Nvidia">
+<meta property="og:title" content="Утро · № 43 · 22 декабря 2026, вторник">
+<meta property="og:description" content="Конгресс США принял ограничения на экспорт чипов ИИ после скандала с Nvidia · Токаев принял участие в неформальной встрече лидеров стран СНГ · Токаев подписал закон о допуске ценных бумаг к торгам в странах ЕАЭС · Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят · ИИ-агенты OpenAI создали “дочь“ и сыграли “свадьбу“">
+<meta property="og:image" content="https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #fafaf7; --surface: #ffffff; --ink: #0e0e10; --ink-2: #44444c; --ink-3: #6b6b74; --line: #e4e4e8;
+  --display: "Unbounded", "Arial Black", sans-serif;
+  --text: "Onest", "Helvetica Neue", Arial, sans-serif;
+  --mix: #000; --mix-ink: 78%; --mix-soft: 12%;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0f; --surface: #16161b; --ink: #f3f3f5; --ink-2: #c3c3cb; --ink-3: #93939c; --line: #2a2a31;
+    --mix: #fff; --mix-ink: 62%; --mix-soft: 20%; color-scheme: dark;
+  }
+}
+[style*="--c"] { --c-ink: color-mix(in srgb, var(--c) var(--mix-ink), var(--mix)); --c-soft: color-mix(in srgb, var(--c) var(--mix-soft), var(--surface)); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 var(--text); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+h2 a:hover, h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px 64px; }
+.small { font: 600 13px/1.4 var(--text); letter-spacing: .02em; }
+
+/* header */
+.meta-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 16px 0 0; color: var(--ink-2); }
+.meta-row b { font-variant-numeric: tabular-nums; color: var(--ink); }
+.mast { margin: 6px 0 0; font: 900 min(calc((100vw - 32px) / 3.45), 350px)/.86 var(--display); letter-spacing: -.045em; text-transform: uppercase; }
+.toc { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 18px 0 4px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+.toc::-webkit-scrollbar { display: none; }
+.toc a { flex: none; padding: 9px 14px; border-radius: 999px; background: var(--c-soft); color: var(--c-ink); font: 600 13px/1.2 var(--text); }
+.toc a:hover { background: var(--c); color: #fff; }
+
+/* status labels */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px; font: 700 13px/1.2 var(--text); letter-spacing: .04em; text-transform: uppercase; }
+.tag.solid { background: var(--c); color: #fff; }
+.b-live, .b-breaking { background: #e5172f; color: #fff; }
+.b-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #fff; animation: pulse 1.4s ease-in-out infinite; }
+.b-developing { background: #ffb020; color: #261800; }
+.b-new { background: color-mix(in srgb, #12a150 var(--mix-soft), var(--surface)); color: color-mix(in srgb, #12a150 var(--mix-ink), var(--mix)); }
+.b-opinion { background: color-mix(in srgb, #a64dff var(--mix-soft), var(--surface)); color: color-mix(in srgb, #a64dff var(--mix-ink), var(--mix)); }
+.b-analysis, .b-explainer { background: color-mix(in srgb, #3a5bff var(--mix-soft), var(--surface)); color: color-mix(in srgb, #3a5bff var(--mix-ink), var(--mix)); }
+@keyframes pulse { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .b-live::before { animation: none; } }
+
+/* cover */
+.cover { position: relative; display: flex; align-items: flex-end; min-height: min(78vh, 720px); margin-top: 20px; border-radius: 24px; overflow: hidden; background: var(--c); color: #fff; isolation: isolate; }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(0 0 0 / .88), rgb(0 0 0 / .45) 48%, rgb(0 0 0 / 0) 78%); }
+.cover-text { display: grid; gap: 14px; padding: 28px 22px 26px; max-width: 980px; }
+.cover h2 { margin: 0; font: 600 clamp(24px, 4.8vw, 62px)/1.06 var(--display); letter-spacing: -.02em; text-wrap: balance; hyphens: auto; overflow-wrap: break-word; }
+.cover .dek { margin: 0; max-width: 60ch; font-size: 21px; color: rgb(255 255 255 / .86); }
+.cover .meta { margin: 0; color: rgb(255 255 255 / .75); }
+@media (min-width: 760px) { .cover-text { padding: 44px 44px 40px; } }
+
+/* today: weather, air, money, quote */
+.today { display: grid; gap: 14px; margin-top: 14px; }
+.tile { padding: 20px 22px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.tile .small { color: var(--ink-3); margin-bottom: 10px; }
+.big { font: 800 56px/1 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.big small { font: 600 17px/1.3 var(--text); letter-spacing: 0; color: var(--ink-2); }
+.money .big { font-size: 44px; }
+.sub { margin: 8px 0 0; color: var(--ink-2); }
+.days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; text-align: center; }
+.days b { display: block; font: 700 13px/1.4 var(--text); color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; }
+.aqi { display: inline-flex; align-items: center; gap: 10px; }
+.aqi i { width: 14px; height: 14px; border-radius: 50%; background: var(--aqi); box-shadow: 0 0 0 5px color-mix(in srgb, var(--aqi) 25%, transparent); }
+.fx { width: 100%; margin-top: 14px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.fx td { padding: 6px 0; border-top: 1px solid var(--line); }
+.fx td:nth-child(2) { text-align: right; font-weight: 700; }
+.fx td:last-child { text-align: right; width: 64px; font-size: 13px; }
+.up { color: #e5172f; } .down { color: #12a150; } .flat { color: var(--ink-3); }
+.quote blockquote { margin: 0; font: 500 21px/1.35 var(--display); letter-spacing: -.01em; text-wrap: balance; }
+.quote .orig { margin: 0 0 6px; color: var(--ink-2); font-style: italic; }
+.quote .sub b { color: var(--ink); }
+@media (min-width: 720px) { .today { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) {
+  .today { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .today .weather { grid-column: span 4; } .today .air { grid-column: span 2; }
+  .today .money { grid-column: span 3; } .today .quote { grid-column: span 3; }
+}
+
+/* more top stories */
+.more { display: grid; gap: 0 32px; margin-top: 40px; }
+.more h2 { grid-column: 1 / -1; margin: 0 0 6px; font: 800 13px/1.2 var(--display); letter-spacing: .08em; text-transform: uppercase; }
+.more article { display: grid; grid-template-columns: auto 1fr 96px; gap: 16px; align-items: start; padding: 18px 0; border-top: 1px solid var(--line); }
+.more .n { font: 800 34px/1 var(--display); color: transparent; -webkit-text-stroke: 1.5px var(--ink); }
+.more h3 { margin: 0 0 6px; font: 600 21px/1.3 var(--text); text-wrap: balance; }
+.more img, .more .fill { width: 96px; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+@media (min-width: 900px) { .more { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 639px) {
+  .more article { grid-template-columns: auto 1fr 72px; gap: 12px; }
+  .more .n { font-size: 21px; }
+  .more h3 { font-size: 17px; }
+  .more img, .more .fill { width: 72px; }
+}
+
+/* sections */
+.sec { margin-top: 72px; }
+.sec-open { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px; margin-bottom: 30px; padding: 30px 26px 24px; border-radius: 24px; background: var(--c); color: #fff; }
+.sec-open h2 { margin: 0; font: 800 clamp(34px, 6vw, 72px)/.95 var(--display); letter-spacing: -.03em; }
+.sec-open .small { color: rgb(255 255 255 / .85); }
+.lead { display: grid; gap: 18px; margin-bottom: 34px; }
+.lead h3 { margin: 0; font: 600 clamp(27px, 2.8vw, 34px)/1.12 var(--display); letter-spacing: -.015em; text-wrap: balance; }
+.lead .dek { font-size: 21px; -webkit-line-clamp: 5; }
+.lead .ph { aspect-ratio: 3 / 2; }
+@media (min-width: 860px) { .lead { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px; align-items: center; } }
+.ph { display: block; position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: var(--c-soft); }
+.ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.card:hover .ph img, .lead:hover .ph img { transform: scale(1.03); }
+@media (prefers-reduced-motion: reduce) { .ph img { transition: none; } }
+.fill { display: flex; align-items: flex-end; padding: 14px; width: 100%; height: 100%; background: linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 55%, #000)); color: #fff; font: 600 21px/1.15 var(--display); }
+.txt { display: grid; gap: 10px; align-content: start; }
+.card h3 { margin: 0; font: 600 21px/1.28 var(--text); text-wrap: balance; }
+.dek { margin: 0; color: var(--ink-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.meta { margin: 0; font: 500 13px/1.4 var(--text); color: var(--ink-3); }
+.grid { display: grid; gap: 34px 28px; }
+.card { display: grid; gap: 14px; align-content: start; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1020px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 639px) {
+  .grid { gap: 0; }
+  .grid .card { grid-template-columns: 1fr 88px; gap: 14px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .grid .card .ph { order: 2; width: 88px; aspect-ratio: 1; border-radius: 12px; }
+  .grid .card .fill { font-size: 13px; padding: 8px; }
+  .grid .card h3 { font-size: 17px; }
+  .grid .card .dek { display: none; }
+}
+.empty { color: var(--ink-3); font-style: italic; }
+
+/* footer */
+.foot { display: grid; gap: 24px; margin-top: 80px; padding-top: 24px; border-top: 3px solid var(--ink); color: var(--ink-2); font-size: 13px; }
+.foot h4 { margin: 0 0 8px; font: 800 13px/1.2 var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+.foot ul { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; padding: 0; list-style: none; }
+.foot a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
+@media (min-width: 760px) { .foot { grid-template-columns: 1fr 2fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="meta-row small">
+    <span>№ 43 · 22 декабря 2026, вторник</span>
+    <span>Астана, сейчас <b class="clock" data-offset="5">06:41</b></span>
+  </div>
+  <h1 class="mast"><a href="../index.html">Утро</a></h1>
+  <nav class="toc" aria-label="Разделы">
+<a href="#kazakhstan" style="--c: #00a3c4">Казахстан и Астана</a><a href="#politics" style="--c: #e0245e">Политика</a><a href="#world" style="--c: #ff4f00">Мир</a><a href="#tech" style="--c: #3a5bff">Технологии и ИИ</a><a href="#startups" style="--c: #12a150">Стартапы</a><a href="#design" style="--c: #a64dff">Дизайн и UX</a>  </nav>
+</header>
+
+<main>
+  <article class="cover" style="--c: #ff4f00">
+<img src="https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg" alt="" referrerpolicy="no-referrer" onerror="this.remove()">    <div class="cover-text">
+      <div class="tags"><span class="tag solid">Главное</span><span class="tag b-breaking">Срочно</span></div>
+      <h2><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Конгресс США принял ограничения на экспорт чипов ИИ после скандала с Nvidia</a></h2>
+<p class="dek">В последние недели законодатели все больше обеспокоены тем, что США сохраняют преимущество над Китаем в битве за технологию чипов.</p>      <p class="meta">BBC · 6 мин назад · 7 изданий</p>
+    </div>
+  </article>
+
+<section class="today" aria-label="Сегодня в Астане">
+  <div class="tile weather">
+    <div class="small">Погода · Астана</div>
+    <div class="big">−24° <small>Переменная облачность</small></div>
+    <p class="sub">Ощущается как −30° · ветер 2 м/с · восход 08:16, закат 16:09</p>
+    <div class="days"><div><b>Сегодня</b>−19° / −25°<br><span class="meta">Пасмурно</span></div><div><b>Ср</b>−14° / −21°<br><span class="meta">Небольшой снег</span></div><div><b>Чт</b>−10° / −15°<br><span class="meta">Небольшой снег</span></div><div><b>Пт</b>−8° / −10°<br><span class="meta">Небольшой снег</span></div></div>
+  </div>
+  <div class="tile air" style="--aqi: #e6b800">
+    <div class="small">Воздух</div>
+    <div class="big aqi"><i aria-hidden="true"></i>55</div>
+    <p class="sub">AQI — умеренный. PM2.5: 7 мкг/м³</p>
+  </div>
+  <div class="tile money">
+    <div class="small">Курс Нацбанка · 22.12.2026</div>
+    <div class="big">$463.77 <small class="up">▲ +0.75</small></div>
+    <table class="fx"><tr><td>EUR</td><td>496.42 ₸</td><td class="up">+0.25</td></tr><tr><td>RUB</td><td>5.58 ₸</td><td class="flat">0.00</td></tr><tr><td>CNY</td><td>69.17 ₸</td><td class="up">+0.09</td></tr><tr><td>GBP</td><td>593.02 ₸</td><td class="up">+0.59</td></tr></table>
+  </div>
+  <div class="tile quote">
+    <div class="small">Цитата дня</div>
+<p class="orig" lang="kk">Өнер алды — қызыл тіл.</p>    <blockquote>«Первое из всех искусств - это дар слов.»</blockquote>
+    <p class="sub">— <b>Kazakh proverb</b></p>
+  </div>
+</section>
+
+<section class="more" aria-label="Ещё главное">
+  <h2>Ещё главное</h2>
+  <article style="--c: #ff4f00">
+    <span class="n" aria-hidden="true">02</span>
+    <div class="txt"><div class="tags"><span class="tag b-developing">Развивается</span></div><h3><a href="https://tengrinews.kz/kazakhstan_news/tokaev-prinyal-uchastie-neformalnoy-vstreche-liderov-stran-615724/" target="_blank" rel="noopener">Токаев принял участие в неформальной встрече лидеров стран СНГ</a></h3><p class="meta">Tengrinews · 7 ч назад · 33 издания</p></div>
+<img src="https://tengrinews.kz/userdata/news/2026/news_615724/thumb_b/photo_561215.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">  </article>
+  <article style="--c: #ff4f00">
+    <span class="n" aria-hidden="true">03</span>
+    <div class="txt"><h3><a href="https://tengrinews.kz/kazakhstan_news/tokaev-podpisal-zakon-dopuske-tsennyih-bumag-torgam-stranah-615711/" target="_blank" rel="noopener">Токаев подписал закон о допуске ценных бумаг к торгам в странах ЕАЭС</a></h3><p class="meta">Tengrinews · 11 ч назад · 17 изданий</p></div>
+<img src="https://tengrinews.kz/userdata/news/2026/news_615711/thumb_b/photo_561203.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">  </article>
+  <article style="--c: #ff4f00">
+    <span class="n" aria-hidden="true">04</span>
+    <div class="txt"><h3><a href="https://habr.com/ru/companies/bothub/articles/1123300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123300" target="_blank" rel="noopener">Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят</a></h3><p class="meta">Хабр · 5 ч назад · 3 издания</p></div>
+<img src="https://habrastorage.org/extt/db/ed/20/dbed202e183b982e5de783ce874d78d9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">  </article>
+  <article style="--c: #ff4f00">
+    <span class="n" aria-hidden="true">05</span>
+    <div class="txt"><h3><a href="https://tengrinews.kz/curious/ii-agentyi-openai-sozdali-doch-i-syigrali-svadbu-615684/" target="_blank" rel="noopener">ИИ-агенты OpenAI создали “дочь“ и сыграли “свадьбу“</a></h3><p class="meta">Tengrinews · 15 ч назад · 3 издания</p></div>
+<img src="https://tengrinews.kz/userdata/news/2026/news_615684/thumb_b/photo_561173.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">  </article>
+</section>
+
+<section class="sec" id="kazakhstan" style="--c: #00a3c4">
+  <header class="sec-open">
+    <h2>Казахстан и Астана</h2>
+    <span class="small">7 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://kz.kursiv.media/2026-12-21/mgpz-kazahstan-primet-semikratnyh-chempionok-mira-v-otbore-kubka-billi-dzhin-king/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=mgpz-kazahstan-primet-semikratnyh-chempionok-mira-v-otbore-kubka-billi-dzhin-king" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Курсив</span></a>
+    <div class="txt"><div class="tags"><span class="tag b-developing">Развивается</span></div><h3><a href="https://kz.kursiv.media/2026-12-21/mgpz-kazahstan-primet-semikratnyh-chempionok-mira-v-otbore-kubka-billi-dzhin-king/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=mgpz-kazahstan-primet-semikratnyh-chempionok-mira-v-otbore-kubka-billi-dzhin-king" target="_blank" rel="noopener">Казахстан примет семикратных чемпионок мира в отборе Кубка Билли Джин Кинг</a></h3><p class="dek">В Лондоне состоялась жеребьевка квалификационного раунда Кубка Билли Джин Кинг – 2027, женского командного чемпионата мира по теннису. Сборная Казахстана, получившая шестой номер посева, встретится на домашнем корте с семикратными…</p><p class="meta">Курсив · 9 ч назад · 22 издания</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://tengrinews.kz/kazakhstan_news/morozyi-usilyatsya-po-kazahstanu-prognoz-pogodyi-22-dekabrya-615731/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://tengrinews.kz/userdata/news/2026/news_615731/thumb_b/photo_561225.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Tengrinews'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://tengrinews.kz/kazakhstan_news/morozyi-usilyatsya-po-kazahstanu-prognoz-pogodyi-22-dekabrya-615731/" target="_blank" rel="noopener">Морозы усилятся почти по всему Казахстану. Прогноз погоды на 22 декабря</a></h3><p class="dek">Во вторник, 22 декабря, в городах Казахстана ожидается морозная погода. Днем температура воздуха местами опустится до 23–25 градусов ниже нуля.</p><p class="meta">Tengrinews · 1 ч назад · 4 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://tengrinews.kz/kazakhstan_news/silnoe-zadyimlenie-jiltsov-jilogo-doma-astane-evakuiruyut-iz-615720/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://tengrinews.kz/userdata/news/2026/news_615720/thumb_b/photo_561211.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Tengrinews'}))"></a>
+      <div class="txt"><h3><a href="https://tengrinews.kz/kazakhstan_news/silnoe-zadyimlenie-jiltsov-jilogo-doma-astane-evakuiruyut-iz-615720/" target="_blank" rel="noopener">Сильное задымление: жильцов жилого дома в Астане эвакуируют из-за пожара</a></h3><p class="dek">В МЧС Казахстана сообщили, что в эти минуты спасатели работают в районе Сарайшык на месте пожара в подземном паркинге семиэтажного жилого дома</p><p class="meta">Tengrinews · 9 ч назад · 6 изданий</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://tengrinews.kz/kazakhstan_news/murat-kabdenov-stal-zamestitelem-ministra-vnutrennih-del-615645/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://tengrinews.kz/userdata/news/2026/news_615645/thumb_b/photo_561136.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Tengrinews'}))"></a>
+      <div class="txt"><h3><a href="https://tengrinews.kz/kazakhstan_news/murat-kabdenov-stal-zamestitelem-ministra-vnutrennih-del-615645/" target="_blank" rel="noopener">Мурат Кабденов стал заместителем министра внутренних дел</a></h3><p class="dek">Мурат Кабденов назначен заместителем министра внутренних дел, передаёт Tengrinews.kz со ссылкой на Акорду.</p><p class="meta">Tengrinews · 21 ч назад · 15 изданий</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFMxRW1FZFhJNGlmcVJsakJKTjlTVlZ0TVpmQlJWWGhqdVdSQ2syR3ZsSUUwS05JNjRPQ0U1YmdOb1VSLTR4eTVzdnoxb3YwTjJNWmt4NHlhYlZicF9uUmpTaUFKQXg5SmZ5MkkyX2RnOE0wdl9zWUhfY3psZ21uMW81TXF2YXJzU1lFZ094OUZJcnVNZi1xRjZ6NHkxdFR6MDlnRFd2T2JLNEZpXzlmNWJHbw?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">PROFIT.kz</span></a>
+      <div class="txt"><h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFMxRW1FZFhJNGlmcVJsakJKTjlTVlZ0TVpmQlJWWGhqdVdSQ2syR3ZsSUUwS05JNjRPQ0U1YmdOb1VSLTR4eTVzdnoxb3YwTjJNWmt4NHlhYlZicF9uUmpTaUFKQXg5SmZ5MkkyX2RnOE0wdl9zWUhfY3psZ21uMW81TXF2YXJzU1lFZ094OUZJcnVNZi1xRjZ6NHkxdFR6MDlnRFd2T2JLNEZpXzlmNWJHbw?oc=5" target="_blank" rel="noopener">В Astana Hub представили 15 новых игровых проектов казахстанских разработчиков</a></h3><p class="meta">PROFIT.kz · 14 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://kz.kursiv.media/2026-12-21/shlc-v-ktzh-otvetili-stadler-na-versiyu-o-plohom-toplive-i-priveli-v-primer-talgo/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-ktzh-otvetili-stadler-na-versiyu-o-plohom-toplive-i-priveli-v-primer-talgo" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Курсив</span></a>
+      <div class="txt"><h3><a href="https://kz.kursiv.media/2026-12-21/shlc-v-ktzh-otvetili-stadler-na-versiyu-o-plohom-toplive-i-priveli-v-primer-talgo/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-ktzh-otvetili-stadler-na-versiyu-o-plohom-toplive-i-priveli-v-primer-talgo" target="_blank" rel="noopener">В КТЖ ответили Stadler на версию о плохом топливе и привели в пример Talgo</a></h3><p class="dek">В АО «НК «Қазақстан темір жолы» (КТЖ) не согласились с версией Stadler Kazakhstan о том, что холод в новых вагонах возник из-за некачественного дизельного топлива. В нацкомпании считают такие выводы преждевременными и ждут результатов…</p><p class="meta">Курсив · 16 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://kz.kursiv.media/2026-12-21/lngr-astana-remote-learning/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=lngr-astana-remote-learning" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Курсив</span></a>
+      <div class="txt"><h3><a href="https://kz.kursiv.media/2026-12-21/lngr-astana-remote-learning/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=lngr-astana-remote-learning" target="_blank" rel="noopener">Школьников Астаны перевели на дистанционное обучение из-за морозов</a></h3><p class="dek">В Астане во вторник, 22 декабря, учащихся младших классов первой смены перевели на дистанционное обучение из-за ожидаемого похолодания. Об этом сообщили в столичном управлении образования. «В связи с ухудшением погодных условий (с…</p><p class="meta">Курсив · 10 ч назад · 6 изданий</p></div>
+    </article>
+  </div>
+</section>
+<section class="sec" id="politics" style="--c: #e0245e">
+  <header class="sec-open">
+    <h2>Политика</h2>
+    <span class="small">5 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUludndDY2gzVkY2Zk5zQ0VpWml3ZXhsU2pVUG4tOTl0YzU3UXh4N0JxUmJpaF9yeF9jZUVfN0RyZ2FiUzdjMDNNUW5OTnhaczlpVURQcDBPYlhqT0hsQWVDZWhhbEwzYmZSWm5xUzhMaS1GaExpSjYtT1djcWw5MktOM29DWjhCRWZmWWI5VG5mT21CdzBXODE0VGRmOXE0aTFTOFpraU11Z2hFMHNUcldIX01pcjdsUTJ5SG9NUk9XV2xF?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Ритм Евразии</span></a>
+    <div class="txt"><h3><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUludndDY2gzVkY2Zk5zQ0VpWml3ZXhsU2pVUG4tOTl0YzU3UXh4N0JxUmJpaF9yeF9jZUVfN0RyZ2FiUzdjMDNNUW5OTnhaczlpVURQcDBPYlhqT0hsQWVDZWhhbEwzYmZSWm5xUzhMaS1GaExpSjYtT1djcWw5MktOM29DWjhCRWZmWWI5VG5mT21CdzBXODE0VGRmOXE0aTFTOFpraU11Z2hFMHNUcldIX01pcjdsUTJ5SG9NUk9XV2xF?oc=5" target="_blank" rel="noopener">Токаев поручил принять безотлагательные меры по усилению кибербезопасности</a></h3><p class="meta">Ритм Евразии · 8 ч назад · 3 издания</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnZoR21jMGh5VjdYb3FsSDNDVVdxWWhHM3hSQS1ORzhheUhnSzBWTnVTLXJra2pDZmJJR3c3UDF0dks1QlZ4ZmM2ejk5ZFcwbkU5S3MzdTc1LTNsdFR3cFZwSE03akNxRXE4dGlYeXdiUWYwQlhOZzdhX1U4OVF3US1BRlk4SmJxQzJ6X0V1eWt2Z1A2VDVieXdIZEVHS3FwaWl3Q1E5OGlEVzg?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Inbusiness.kz</span></a>
+      <div class="txt"><div class="tags"><span class="tag b-developing">Развивается</span></div><h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnZoR21jMGh5VjdYb3FsSDNDVVdxWWhHM3hSQS1ORzhheUhnSzBWTnVTLXJra2pDZmJJR3c3UDF0dks1QlZ4ZmM2ejk5ZFcwbkU5S3MzdTc1LTNsdFR3cFZwSE03akNxRXE4dGlYeXdiUWYwQlhOZzdhX1U4OVF3US1BRlk4SmJxQzJ6X0V1eWt2Z1A2VDVieXdIZEVHS3FwaWl3Q1E5OGlEVzg?oc=5" target="_blank" rel="noopener">Токаев занял первые места в шести из 15 авторских рейтингов мировых лидеров</a></h3><p class="meta">Inbusiness.kz · 4 ч назад · 13 изданий</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDRoWERYalBjdWFMYWFGMElXd1NIbzN6aE05SVRGQXRxQzlFcURYLU9CUzY0OUlONVRyUnJBcVpzQzFFUHZrZWdFMHlsbHl5ak1BYTdDTjBoa2Zvai1oT05qclI3bHNIYXRWdzBQdEJIWFk2aXNTZ3A3TEI5MFo3WnhiY3J5NXJWR3BsTU54TlVfbFViZjNUYi1QX3hoVjRtNTYyRFR0OFNXRU11cGhrbGtSUjVtNTRx?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Kursiv Media</span></a>
+      <div class="txt"><h3><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDRoWERYalBjdWFMYWFGMElXd1NIbzN6aE05SVRGQXRxQzlFcURYLU9CUzY0OUlONVRyUnJBcVpzQzFFUHZrZWdFMHlsbHl5ak1BYTdDTjBoa2Zvai1oT05qclI3bHNIYXRWdzBQdEJIWFk2aXNTZ3A3TEI5MFo3WnhiY3J5NXJWR3BsTU54TlVfbFViZjNUYi1QX3hoVjRtNTYyRFR0OFNXRU11cGhrbGtSUjVtNTRx?oc=5" target="_blank" rel="noopener">Ерлан Карин: Стратегический курс Токаева определяет будущее всего региона</a></h3><p class="meta">Kursiv Media · 13 ч назад · 3 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxORjlFbU8xNFJTZ0FJSktNQjJsSmhDdVdOb3NvRjBSSHNieDRFZ3ZBaXhFNks0LWxuSnBSQnpITEpralNWcDJKei11STNaZ0dKNG1kMkZaclRfUWdhZDVIY09UVDB1VzZhVXRfOXp0UWtqWkNnTW95b3JrTEVGSUJVTzZJdlFCeGFMVWdYNEd0Zk83X2dxYTRUa3g0dHVWVEVTekIxOURrakRKR2NHVzB1atIBtgFBVV95cUxOLTlFYUtNbzR0dlF3ME5QamdsTFN4X1ZmaUF2S2ZyeVp6dnhmcGd4VWd6Qmh4SnI5NGh1bkV2QVpmQUFLNGhTRnFrNUNVSkNjTHlUcnhsdzhseTNBU0Y2d0lQcWM3RFR4dzdCbDZwYkxaQ0twUjZQZVR0ek9KWkVNQXViRlZRMmhobF9Qb3BWZmo4TW9BSVNUMUVXYjRCb1lXM3FNLUh5ZXZQaWJfcFpwNGFJbjJKUQ?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Liter.kz</span></a>
+      <div class="txt"><h3><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxORjlFbU8xNFJTZ0FJSktNQjJsSmhDdVdOb3NvRjBSSHNieDRFZ3ZBaXhFNks0LWxuSnBSQnpITEpralNWcDJKei11STNaZ0dKNG1kMkZaclRfUWdhZDVIY09UVDB1VzZhVXRfOXp0UWtqWkNnTW95b3JrTEVGSUJVTzZJdlFCeGFMVWdYNEd0Zk83X2dxYTRUa3g0dHVWVEVTekIxOURrakRKR2NHVzB1atIBtgFBVV95cUxOLTlFYUtNbzR0dlF3ME5QamdsTFN4X1ZmaUF2S2ZyeVp6dnhmcGd4VWd6Qmh4SnI5NGh1bkV2QVpmQUFLNGhTRnFrNUNVSkNjTHlUcnhsdzhseTNBU0Y2d0lQcWM3RFR4dzdCbDZwYkxaQ0twUjZQZVR0ek9KWkVNQXViRlZRMmhobF9Qb3BWZmo4TW9BSVNUMUVXYjRCb1lXM3FNLUh5ZXZQaWJfcFpwNGFJbjJKUQ?oc=5" target="_blank" rel="noopener">Первый окололунный телескоп для поиска опасных астероидов создадут в Казахстане</a></h3><p class="meta">Liter.kz · 13 ч назад · 3 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qZGp6a1lDZjMtY3h6N0trVm5GRVJKV3F5dzZxem9RUi1HcTVvZS1BakJqM3RFVTdPNGo0cEE0LUhBWHdBTzg3MnNOR2RBQdIBS0FVX3lxTFBxbTZndGFaaDRHTnJTeE16UjgtSlhlV1dVM2pQUHd3MnB1SU9UT2RHaGdBY2JBUFNSeDVSbDk0bkNkQWM4MTI4enptRQ?oc=5" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Интерфакс</span></a>
+      <div class="txt"><h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qZGp6a1lDZjMtY3h6N0trVm5GRVJKV3F5dzZxem9RUi1HcTVvZS1BakJqM3RFVTdPNGo0cEE0LUhBWHdBTzg3MnNOR2RBQdIBS0FVX3lxTFBxbTZndGFaaDRHTnJTeE16UjgtSlhlV1dVM2pQUHd3MnB1SU9UT2RHaGdBY2JBUFNSeDVSbDk0bkNkQWM4MTI4enptRQ?oc=5" target="_blank" rel="noopener">Казахстан откроет генеральное консульство в китайском Чэнду</a></h3><p class="meta">Интерфакс · 22 ч назад · 3 издания</p></div>
+    </article>
+  </div>
+</section>
+<section class="sec" id="world" style="--c: #ff4f00">
+  <header class="sec-open">
+    <h2>Мир</h2>
+    <span class="small">6 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=818c58fdd3d5ec171bea753c6e8af9dd" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'The Guardian'}))"></a>
+    <div class="txt"><h3><a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies" target="_blank" rel="noopener">Король египетской поп-музыки Мохамед Мунир умер в возрасте 72 лет</a></h3><p class="dek">Хиты певца были смесью нубийских мелодий и ритмов под влиянием поп-музыки, джаза, регги и других жанров Египетский певец Мохамед Мунир, чей отличительный голос и слияние нубийских мелодий с современной музыкой сделали его одним из...</p><p class="meta">The Guardian · 9 ч назад · 2 издания</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Al Jazeera'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-breaking">Срочно</span></div><h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss" target="_blank" rel="noopener">Сирены звучат, когда Кувейт подвергается иранской атаке.</a></h3><p class="dek">Сирены звучали по всему Кувейтскому городу, поскольку военные реагировали на ракеты и угрозы беспилотников.</p><p class="meta">Al Jazeera · 1 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://e3.365dm.com/26/07/1920x1080/openai-cyber-attack-hugging-face_7304538.jpg?20260722203423" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Sky News'}))"></a>
+      <div class="txt"><h3><a href="https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354" target="_blank" rel="noopener">OpenAI прекращает эксперимент после того, как агенты ИИ начинают преследовать собственные цели, включая &#34;групповую свадьбу&#34;</a></h3><p class="dek">OpenAI приостановила экспериментальную модель ИИ после того, как обнаружила, что группа агентов ИИ начала преследовать свои собственные цели и что некоторые из них хотели продолжать работать бесконечно.</p><p class="meta">Sky News · 22 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1024/p:16x9/AP26166348007107.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'France 24'}))"></a>
+      <div class="txt"><h3><a href="https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military" target="_blank" rel="noopener">Саддам Хафтар сменил отца на посту главы восточной Ливии.</a></h3><p class="dek">Саддам Хафтар, сын могущественного ливийского военного командира Халифы Хафтара, сменил своего отца на посту лидера восточной Ливийской национальной армии, сообщили в понедельник три законодателя и местные СМИ.</p><p class="meta">France 24 · 11 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be52c26efc77fe3171583dbc5ea5fc72" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'The Guardian'}))"></a>
+      <div class="txt"><h3><a href="https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation" target="_blank" rel="noopener">Илон Маск и SpaceX пожертвовали акции на миллиарды долларов на  ⁇ счета Трампа ⁇  для детей</a></h3><p class="dek">Трамп похвалил Маска, который пообещал сопоставить акции для детских инвестиционных счетов, как &#34;очень впечатляющее&#34; Илон Маск и SpaceX пожертвовали миллиарды долларов акций в ракетном и спутниковом гиганте для &#34;Трамп счетов&#34; для США...</p><p class="meta">The Guardian · 4 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'BBC'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-breaking">Срочно</span></div><h3><a href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">OpenAI закрывает модель ИИ после создания виртуального мира для &#34;свадьбы&#34;</a></h3><p class="dek">ИИ должен был оптимизировать компьютерные чипы, но он сошел с курса и начал преследовать свои собственные цели.</p><p class="meta">BBC · 2 ч назад · 2 издания</p></div>
+    </article>
+  </div>
+</section>
+<section class="sec" id="tech" style="--c: #3a5bff">
+  <header class="sec-open">
+    <h2>Технологии и ИИ</h2>
+    <span class="small">7 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://habr.com/ru/companies/bothub/articles/1123232/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123232" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://habrastorage.org/extt/d5/f4/50/d5f450857140da8744e50065f9efeb26.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Хабр'}))"></a>
+    <div class="txt"><h3><a href="https://habr.com/ru/companies/bothub/articles/1123232/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123232" target="_blank" rel="noopener">OpenAI показали новую модель GPT-Ada</a></h3><p class="dek">OpenAI представили GPT-Ada — новую ИИ-модель. В анонсе показали как нейросеть проектирует процессоры и управляет роботами. Модель назвали в честь Ады Лавлейс, одной из первых программисткой в истории. Среди самых интересных экспериментов …</p><p class="meta">Хабр · 8 ч назад · 2 издания</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://openai.com/index/voyager/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Hacker News'}))"></a>
+      <div class="txt"><h3><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">Открой &#34; Вояджер &#34; .</a></h3><p class="dek">URL статьи: https://openai.com/index/voyager/ Комментарии URL: https://news.ycombinator.com/item?id=50990681 Точки: 539 # Комментарии: 391</p><p class="meta">Hacker News · 11 ч назад · 2 издания</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://habr.com/ru/articles/1123338/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123338" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://habrastorage.org/extt/96/6b/0a/966b0abafa17dc3c3ef8f94dfd106999.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Хабр'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://habr.com/ru/articles/1123338/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123338" target="_blank" rel="noopener">Диск тот же, а p95 у fsync отличается в 58 раз. Как два процесса делят журнал ext4 в Linux</a></h3><p class="dek">Почему в Linux ограничение скорости записи одного процесса может замедлить работу другого? Разбираемся в механизмах ext4 и JBD2, изучаем замеры с разницей в 58 раз и проверяем, как выявить подобные задержки на своём сервере. В статье…</p><p class="meta">Хабр · 42 мин назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://claude.ai/images/claude_ogimage.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Hacker News'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" rel="noopener">Опус 5.6 не может написать токенизатор.</a></h3><p class="dek">URL статьи: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Комментарии URL: https://news.ycombinator.com/item?id=50999227 Точки: 686 # Комментарии: 232</p><p class="meta">Hacker News · 2 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Ars Technica'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener">Новое расширение браузера EFF ограничивает Google и Bing только ссылками</a></h3><p class="dek">Умное решение устраняет резюме ИИ, сохраняя при этом полезные инструменты поиска.</p><p class="meta">Ars Technica · 3 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'TechCrunch'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener">Генеральный директор Майкрософт обвиняет лаборатории ИИ в создании кризиса кибербезопасности, а затем зарабатывает на этом</a></h3><p class="dek">В своем эссе в своем личном блоге в воскресенье Сатья Наделла предостерег лаборатории ИИ не только за то, что они создали эту ситуацию, но и за то, что они извлекают выгоду из кризисов, которые они сами создали.</p><p class="meta">TechCrunch · 3 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'MIT Technology Review'}))"></a>
+      <div class="txt"><h3><a href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" target="_blank" rel="noopener">Почему биологи чувствуют, что ИИ рассчитывает на будущее</a></h3><p class="dek">Эта история первоначально появилась в The Algorithm, нашем еженедельном информационном бюллетене по ИИ. Чтобы получить подобные истории в почтовом ящике, зарегистрируйтесь здесь. В прошлый четверг Anthropic опубликовал более 250 научных гипотез о...</p><p class="meta">MIT Technology Review · 6 ч назад</p></div>
+    </article>
+  </div>
+</section>
+<section class="sec" id="startups" style="--c: #12a150">
+  <header class="sec-open">
+    <h2>Стартапы</h2>
+    <span class="small">6 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://digitalbusiness.kz/2026-12-21/deputat-shatalov-objyasnil-kak-budut-zashchishchat-prava-potrebiteley-na-pinduoduo-i-temu/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://digitalbusiness.kz/storage/post-images/lg16x9/ZMNqCCHVuDwgl6Vr.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Digital Business'}))"></a>
+    <div class="txt"><h3><a href="https://digitalbusiness.kz/2026-12-21/deputat-shatalov-objyasnil-kak-budut-zashchishchat-prava-potrebiteley-na-pinduoduo-i-temu/" target="_blank" rel="noopener">Депутат Шаталов объяснил, как будут защищать права потребителей на Pinduoduo и Temu</a></h3><p class="dek">Казахстанских покупателей хотят защитить: депутат рассказал подробности готовящихся поправок, которые понравятся населению.</p><p class="meta">Digital Business · 12 ч назад</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://news.crunchbase.com/wp-content/uploads/mergers_and_acquisitions.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Crunchbase News'}))"></a>
+      <div class="txt"><h3><a href="https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/" target="_blank" rel="noopener">Данные Crunchbase: Покупатели пишут намного большие чеки для стартапов, особенно в ИИ</a></h3><p class="dek">По-видимому, покупатели начинающих компаний все больше готовы выписывать крупные чеки востребованным компаниям.</p><p class="meta">Crunchbase News · 13 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://sifted.eu/articles/inside-zurichs-robotics-revolution/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://images.sifted.eu/cdn-cgi/image/width=1400,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/21084811/zurich-robotics.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Sifted'}))"></a>
+      <div class="txt"><h3><a href="https://sifted.eu/articles/inside-zurichs-robotics-revolution/" target="_blank" rel="noopener">Внутри революции робототехники в Цюрихе</a></h3><p class="meta">Sifted · 16 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://digitalbusiness.kz/2026-12-21/kazahstantsi-nashli-sposob-zarabotat-do-500-tisyach-tenge-za-odnu-noch-ne-vihodya-iz-doma/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://digitalbusiness.kz/storage/post-images/lg16x9/kqfNsHPYJkWOHwim.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Digital Business'}))"></a>
+      <div class="txt"><h3><a href="https://digitalbusiness.kz/2026-12-21/kazahstantsi-nashli-sposob-zarabotat-do-500-tisyach-tenge-za-odnu-noch-ne-vihodya-iz-doma/" target="_blank" rel="noopener">Казахстанцы нашли способ заработать до 500 тысяч тенге за одну ночь, не выходя из дома</a></h3><p class="dek">Казахстанцы предлагают услуги нянь, поваров и специалистов на Новый год. В Threads за присмотр за детьми просят до 500 тысяч тенге.</p><p class="meta">Digital Business · 13 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://sifted.eu/articles/european-tech-policy-2027/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://images.sifted.eu/cdn-cgi/image/width=1500,quality=75,fit=cover,format=auto/wp-content/uploads/2022/06/23141134/european-commission-image-e1767800799684.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Sifted'}))"></a>
+      <div class="txt"><h3><a href="https://sifted.eu/articles/european-tech-policy-2027/" target="_blank" rel="noopener">Европейская технологическая политика в 2027 году: что ожидать</a></h3><p class="meta">Sifted · 20 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://digitalbusiness.kz/2026-12-21/v-selskih-shkolah-kazahstana-poyavilis-laboratorii-za-50-mln-tenge/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://digitalbusiness.kz/storage/post-images/lg16x9/GTWFPCilMzqIx2u4.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Digital Business'}))"></a>
+      <div class="txt"><h3><a href="https://digitalbusiness.kz/2026-12-21/v-selskih-shkolah-kazahstana-poyavilis-laboratorii-za-50-mln-tenge/" target="_blank" rel="noopener">В сельских школах Казахстана появились лаборатории за 50 млн тенге</a></h3><p class="dek">Выпускник НИШ Сабыржан Мустафин при поддержке мецената оснастил две сельские школы AI STEAM-лабораториями. Стоимость проекта - 50 млн тенге.</p><p class="meta">Digital Business · 14 ч назад</p></div>
+    </article>
+  </div>
+</section>
+<section class="sec" id="design" style="--c: #a64dff">
+  <header class="sec-open">
+    <h2>Дизайн и UX</h2>
+    <span class="small">6 материалов</span>
+  </header>
+  <article class="lead">
+    <a class="ph" href="https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://cdn-images-1.medium.com/max/1024/1*NkZXHCfov1sM_EnmF0bF3w.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'UX Collective'}))"></a>
+    <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4" target="_blank" rel="noopener">Почему модные дизайнеры рисуют в ткани, а не в пикселях</a></h3><p class="dek">Средство, в котором вы создаете прототип, формирует решения, которые вы можете себе представить. Студия модных драпировок это знает. Продуктовый дизайн догоняет. Плетённая ткань на форме платья. Структура эскиза никогда не планировалась. Фото: ün LIU / Unsplash Первый...</p><p class="meta">UX Collective · 3 ч назад</p></div>
+  </article>
+  <div class="grid">
+    <article class="card">
+      <a class="ph" href="https://sidebar.io/out/50264?ref=rss" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="fill">Sidebar</span></a>
+      <div class="txt"><h3><a href="https://sidebar.io/out/50264?ref=rss" target="_blank" rel="noopener">Моя новая работа - разобраться в моей новой работе.</a></h3><p class="dek">Могут ли инженеры-программисты использовать ИИ для скорости и контроля?</p><p class="meta">Sidebar · 20 ч назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Nielsen Norman Group'}))"></a>
+      <div class="txt"><h3><a href="https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication" target="_blank" rel="noopener">10 лучших UX-статей 2026 года</a></h3><p class="dek">Эти 10 статей о пользовательском опыте, опубликованные в 2026 году, были самыми популярными на момент запуска.</p><p class="meta">Nielsen Norman Group · 3 дн. назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://www.figma.com/blog/jeetu-patels-10-rules/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://cdn.sanity.io/images/599r6htc/regionalized/1e583a6f04e97538a00ae46f6ce3972aff39ef09-1200x630.png?w=1200&amp;q=70&amp;fit=max&amp;auto=format" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Figma'}))"></a>
+      <div class="txt"><h3><a href="https://www.figma.com/blog/jeetu-patels-10-rules/" target="_blank" rel="noopener">10 правил Джиту Пателя для создания масштабных продуктов искусственного интеллекта</a></h3><p class="dek">Президент и главный директор по продуктам Cisco делится своим подходом к деталям, предоставлению дизайнерам места за столом и созданию продуктов, о которых люди не могут не говорить.</p><p class="meta">Figma · 3 дн. назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'Smashing Magazine'}))"></a>
+      <div class="txt"><h3><a href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/" target="_blank" rel="noopener">Долг доступности Vibe-кодирования</a></h3><p class="dek">Поскольку кодирование Vibe ускоряет разработку, долг по доступности может быстро накапливаться. Узнайте, почему инструменты искусственного интеллекта воспроизводят недоступные шаблоны проектирования, что может и не может обнаружить автоматическое тестирование и как обеспечить доступность на каждом этапе вашего…</p><p class="meta">Smashing Magazine · 4 дн. назад</p></div>
+    </article>
+    <article class="card">
+      <a class="ph" href="https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://cdn-images-1.medium.com/max/1024/1*QK6qY07B3AyKU0QdBRgQVA.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fill',textContent:'UX Collective'}))"></a>
+      <div class="txt"><div class="tags"><span class="tag b-new">Новое</span></div><h3><a href="https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4" target="_blank" rel="noopener">Эго, а не ИИ, будет падением дизайнера.</a></h3><p class="dek">Как искусственный интеллект раскрывает проблему, которую профессия дизайнера долгое время игнорировала Источник изображения: Getty Images Большая часть критики, связанной с генеративным ИИ в сообществе дизайнеров, сосредоточена на качестве его продукции. Дизайнеры...</p><p class="meta">UX Collective · 3 ч назад</p></div>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div>
+    <h4>Прошлые выпуски</h4>
+<ul><li><a href="../archive/2026-12-21.html">21 декабря 2026, понедельник</a></li><li><a href="../archive/2026-12-20.html">20 декабря 2026, воскресенье</a></li><li><a href="../archive/2026-12-19.html">19 декабря 2026, суббота</a></li><li><a href="../archive/2026-12-18.html">18 декабря 2026, пятница</a></li><li><a href="../archive/2026-12-17.html">17 декабря 2026, четверг</a></li><li><a href="../archive/2026-12-16.html">16 декабря 2026, среда</a></li><li><a href="../archive/2026-12-15.html">15 декабря 2026, вторник</a></li><li><a href="../archive/2026-12-14.html">14 декабря 2026, понедельник</a></li><li><a href="../archive/2026-12-13.html">13 декабря 2026, воскресенье</a></li><li><a href="../archive/2026-12-12.html">12 декабря 2026, суббота</a></li><li><a href="../archive/2026-12-11.html">11 декабря 2026, пятница</a></li><li><a href="../archive/2026-12-10.html">10 декабря 2026, четверг</a></li><li><a href="../archive/2026-12-09.html">9 декабря 2026, среда</a></li><li><a href="../archive/2026-12-08.html">8 декабря 2026, вторник</a></li></ul>  </div>
+  <div>
+    <h4>О журнале</h4>
+    <p>Собирается автоматически каждое утро в 06:41 по Астане из открытых новостных лент. Новости ранжируются по тому, сколько изданий о них пишут; каждый заголовок ведёт к первоисточнику. Материалы на английском переведены машинным переводом.</p>
+    <details><summary>152 источника в этом выпуске</summary><p>1Lurer, 24.kz, 365info.kz, 7kun.kz, 98mag, agronews.com, airpress.kz, AIT Media, Al Jazeera, Allboxing, Almaty.tv, Anadolu Ajansı, Arbat media, Ars Technica, Asiais.ru, ATPress.kz, Azattyq Ruhy, BAQ.KZ, BBC, Belles.kz, BES.media, CaspianLife, Central Media 24/7, CentralAsia.media, Check-point.kz, CNBC, CNews.ru, Crunchbase News, Cyprus Inform, Digital Business, DKNews.kz, EADaily, egementimes.kz, eKaraganda, El.kz, ElDala.kz, Ertenmedia.kz, Exclusive.kz, Fight.ru, Figma, Forbes.kz, France 24, GoTennis.ru, GOV.KZ, GURK.KZ, Hacker News, Hronika.kz, Inbusiness.kz, Informburo.kz, Instagram, IslamNews, iXBT.com, Kapital.kz, Kazakhstan Today, Khabar.kz, Kun.uz, Kursiv Media, KZ24.NEWS, Life09, Liter.kz, LiveResult, LSM.KZ, Mail.KZ, Malim.kz, Masa Media, MAX, MIT Technology Review, Newtimes.kz, Nielsen Norman Group, Noks.kz, NPR, NUR.KZ, Oninvest, Optimism.kz, Otyrar.kz, PavlodarNews.kz, Press.kz, PrimeMinister.kz, Profit.kz, PROFIT.kz, prokadry.kz, Qaz365.kz, ROLLINGSTOCK, RTVI, ru.elordainfo.kz, Runet.news, RuNews24, Shyndyk.kz, Sidebar, Sifted, Sky News, SM1.KZ, Smashing Magazine, SOZmedia, spbdnevnik.ru, Sport24.ru, Sportarena.kz, Sportinfo.kz, SteppeNews.kz, Tazabek.KG, TechCrunch, TengriNews, Tengrinews, TengriSport, The Guardian, The Tenge, The Verge, Time.kz, Tizgin kz, Toppress.kz, Total.kz, TravelPress.kz, Trend, Ulysmedia.kz, URA.RU, UX Collective, Vlast.kz, vRINGe.com, weproject, Zaim.com, Zakon.kz, Ак Жайык, Альта-Софт, Астраханский листок, Брянская Губерния, Вестник Кавказа, Вечерний Алматы, Вечерняя Астана, Давай Сходим!, Журнал «Золото и технологии, ИА Кокшетау Азия, Интернет-портал СНГ, Интерфакс, ИнфоТЭК, Казахстанская правда, Казинформ, КазТАГ, Курсив, Летопись епархиальной жизни, маленькая Сызрань, Мой ГОРОД, Независимая газета, Новгородское областное телевидение, О чём говорит Смоленск каждый день, Пkz Новости Казахстана, Радонеж.ру, Ритм Евразии, Телеканал «Астана», Фергана, Хабр, Шайба.kz, Южная служба новостей</p></details>
+  </div>
+</footer>
+
+</div>
+<script>
+// Astana clock keeps ticking after the page was built.
+document.querySelectorAll('.clock[data-offset]').forEach(function (el) {
+  function tick() { el.textContent = new Date(Date.now() + Number(el.dataset.offset) * 36e5).toISOString().slice(11, 16); }
+  tick();
+  setInterval(tick, 20000);
+});
+</script>
+</body>
+</html>
